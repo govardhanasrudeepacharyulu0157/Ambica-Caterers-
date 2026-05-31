@@ -1,0 +1,1492 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Venkata Sai Ambica Caterers - Premium Pure Vegetarian Daily Carrier Service & Catering in Hyderabad. Fresh homely meals delivered daily near Hitech City, Madhapur, Kukatpally and all major areas."/>
+<meta name="keywords" content="daily carrier service hyderabad, pure veg meals hyderabad, catering hitech city, vegetarian food delivery hyderabad, wedding catering hyderabad"/>
+<title>Venkata Sai Ambica Caterers | Pure Veg Meals & Catering Hyderabad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&family=Noto+Serif+Telugu:wght@400;700&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --saffron: #E8621A;
+  --saffron-dark: #C44D0E;
+  --saffron-light: #F5832E;
+  --gold: #D4A017;
+  --gold-light: #F0C040;
+  --green: #2D6A35;
+  --green-light: #3D8B47;
+  --cream: #FDF6EC;
+  --cream-dark: #F5E8D0;
+  --brown: #5C3A1E;
+  --text-dark: #1A0F00;
+  --text-mid: #4A3020;
+  --text-light: #7A6050;
+  --white: #FFFFFF;
+  --shadow-warm: 0 8px 40px rgba(232,98,26,0.18);
+  --shadow-card: 0 4px 24px rgba(90,40,10,0.12);
+  --radius: 18px;
+  --radius-sm: 10px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--cream);
+  color:var(--text-dark);
+  overflow-x:hidden;
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar{width:6px;}
+::-webkit-scrollbar-track{background:var(--cream-dark);}
+::-webkit-scrollbar-thumb{background:var(--saffron);border-radius:10px;}
+
+/* ===== NAVBAR ===== */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  padding:0 5%;
+  display:flex;align-items:center;justify-content:space-between;
+  height:72px;
+  background:rgba(253,246,236,0.92);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(232,98,26,0.12);
+  transition:all 0.3s;
+}
+nav.scrolled{
+  height:60px;
+  background:rgba(253,246,236,0.98);
+  box-shadow:0 2px 20px rgba(232,98,26,0.15);
+}
+.nav-logo{
+  display:flex;align-items:center;gap:10px;
+  text-decoration:none;
+}
+.nav-logo-icon{
+  width:44px;height:44px;
+  background:linear-gradient(135deg,var(--saffron),var(--gold));
+  border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;
+  box-shadow:0 4px 12px rgba(232,98,26,0.3);
+}
+.nav-logo-text{
+  display:flex;flex-direction:column;line-height:1.1;
+}
+.nav-logo-main{
+  font-family:'Playfair Display',serif;
+  font-size:15px;font-weight:700;
+  color:var(--saffron-dark);
+}
+.nav-logo-sub{
+  font-size:10px;font-weight:500;
+  color:var(--green);letter-spacing:0.5px;
+}
+.nav-links{
+  display:flex;gap:28px;list-style:none;
+}
+.nav-links a{
+  text-decoration:none;
+  font-size:14px;font-weight:500;
+  color:var(--text-mid);
+  transition:color 0.2s;
+  position:relative;
+}
+.nav-links a::after{
+  content:'';position:absolute;bottom:-4px;left:0;right:0;height:2px;
+  background:var(--saffron);border-radius:2px;
+  transform:scaleX(0);transition:transform 0.2s;
+}
+.nav-links a:hover{color:var(--saffron);}
+.nav-links a:hover::after{transform:scaleX(1);}
+.nav-cta{
+  display:flex;gap:10px;align-items:center;
+}
+.btn-call-nav{
+  display:flex;align-items:center;gap:6px;
+  padding:9px 18px;
+  background:var(--saffron);
+  color:white;border-radius:50px;
+  text-decoration:none;font-size:13px;font-weight:600;
+  transition:all 0.2s;
+  box-shadow:0 3px 12px rgba(232,98,26,0.3);
+}
+.btn-call-nav:hover{background:var(--saffron-dark);transform:translateY(-1px);}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;}
+.hamburger span{display:block;width:24px;height:2px;background:var(--saffron);border-radius:2px;transition:all 0.3s;}
+.mobile-menu{
+  display:none;position:fixed;top:72px;left:0;right:0;z-index:999;
+  background:var(--cream);border-bottom:2px solid var(--saffron-light);
+  padding:20px 5%;
+  flex-direction:column;gap:16px;
+  box-shadow:0 8px 24px rgba(0,0,0,0.1);
+}
+.mobile-menu.open{display:flex;}
+.mobile-menu a{
+  text-decoration:none;color:var(--text-mid);font-size:15px;font-weight:500;
+  padding:8px 0;border-bottom:1px solid var(--cream-dark);
+}
+.mobile-cta-row{display:flex;gap:10px;margin-top:8px;}
+/* ===== HERO ===== */
+.hero{
+  min-height:100vh;
+  padding-top:72px;
+  position:relative;
+  overflow:hidden;
+  display:flex;align-items:center;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse at 70% 50%, rgba(232,98,26,0.08) 0%, transparent 60%),
+    radial-gradient(ellipse at 20% 80%, rgba(45,106,53,0.06) 0%, transparent 50%),
+    linear-gradient(160deg, #FDF6EC 0%, #F9EDD8 50%, #FDF2E0 100%);
+}
+.hero-pattern{
+  position:absolute;inset:0;
+  background-image:radial-gradient(circle, rgba(232,98,26,0.06) 1px, transparent 1px);
+  background-size:32px 32px;
+}
+.hero-container{
+  position:relative;z-index:2;
+  width:100%;max-width:1200px;
+  margin:0 auto;
+  padding:60px 5%;
+  display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(232,98,26,0.1);
+  border:1px solid rgba(232,98,26,0.2);
+  border-radius:50px;padding:6px 16px;
+  font-size:13px;font-weight:600;color:var(--saffron-dark);
+  margin-bottom:24px;
+  animation:fadeInUp 0.6s ease both;
+}
+.hero-title{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(36px,4.5vw,58px);
+  font-weight:900;line-height:1.1;
+  color:var(--text-dark);
+  margin-bottom:20px;
+  animation:fadeInUp 0.7s ease 0.1s both;
+}
+.hero-title span{
+  color:var(--saffron);
+  display:block;
+}
+.hero-title em{
+  font-style:normal;color:var(--green);
+}
+.hero-sub{
+  font-size:17px;line-height:1.7;
+  color:var(--text-mid);
+  margin-bottom:32px;
+  animation:fadeInUp 0.7s ease 0.2s both;
+}
+.hero-trust{
+  display:flex;flex-wrap:wrap;gap:12px;
+  margin-bottom:36px;
+  animation:fadeInUp 0.7s ease 0.3s both;
+}
+.trust-pill{
+  display:flex;align-items:center;gap:6px;
+  background:white;
+  border:1px solid rgba(232,98,26,0.15);
+  border-radius:50px;padding:7px 14px;
+  font-size:13px;font-weight:500;color:var(--text-mid);
+  box-shadow:0 2px 8px rgba(0,0,0,0.06);
+}
+.trust-pill .star{color:var(--gold);font-size:14px;}
+.hero-btns{
+  display:flex;flex-wrap:wrap;gap:12px;
+  animation:fadeInUp 0.7s ease 0.4s both;
+}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:14px 28px;
+  background:linear-gradient(135deg,var(--saffron),var(--saffron-dark));
+  color:white;border-radius:50px;
+  text-decoration:none;font-size:15px;font-weight:600;
+  box-shadow:0 6px 24px rgba(232,98,26,0.35);
+  transition:all 0.25s;border:none;cursor:pointer;
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(232,98,26,0.4);}
+.btn-whatsapp{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:14px 28px;
+  background:linear-gradient(135deg,#25D366,#1DA851);
+  color:white;border-radius:50px;
+  text-decoration:none;font-size:15px;font-weight:600;
+  box-shadow:0 6px 24px rgba(37,211,102,0.3);
+  transition:all 0.25s;
+}
+.btn-whatsapp:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(37,211,102,0.4);}
+.btn-outline{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:14px 28px;
+  background:transparent;
+  border:2px solid var(--green);
+  color:var(--green);border-radius:50px;
+  text-decoration:none;font-size:15px;font-weight:600;
+  transition:all 0.25s;cursor:pointer;
+}
+.btn-outline:hover{background:var(--green);color:white;transform:translateY(-2px);}
+
+.hero-visual{
+  position:relative;
+  animation:fadeInRight 0.8s ease 0.2s both;
+}
+.hero-img-frame{
+  position:relative;
+  border-radius:32px;overflow:hidden;
+  box-shadow:0 30px 80px rgba(90,40,10,0.25);
+  aspect-ratio:4/5;
+}
+.hero-img-frame img{
+  width:100%;height:100%;object-fit:cover;
+}
+.hero-img-placeholder{
+  width:100%;height:100%;
+  background:linear-gradient(160deg,#F5832E 0%,#D4A017 40%,#2D6A35 100%);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  color:white;text-align:center;padding:40px;
+}
+.hero-img-placeholder .big-icon{font-size:80px;margin-bottom:16px;filter:drop-shadow(0 4px 12px rgba(0,0,0,0.2));}
+.hero-img-placeholder p{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;opacity:0.95;}
+.hero-img-placeholder small{font-size:13px;opacity:0.8;margin-top:8px;}
+
+.hero-float-card{
+  position:absolute;
+  background:white;border-radius:16px;
+  padding:14px 18px;
+  box-shadow:0 8px 32px rgba(0,0,0,0.12);
+  display:flex;align-items:center;gap:10px;
+}
+.hero-float-card.card1{bottom:24px;left:-32px;animation:floatCard 3s ease-in-out infinite;}
+.hero-float-card.card2{top:40px;right:-20px;animation:floatCard 3s ease-in-out 1.5s infinite;}
+.hfc-icon{font-size:28px;}
+.hfc-text{line-height:1.2;}
+.hfc-num{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--saffron);}
+.hfc-label{font-size:11px;color:var(--text-light);}
+
+/* ===== SECTION COMMON ===== */
+section{padding:90px 5%;}
+.section-inner{max-width:1200px;margin:0 auto;}
+.section-tag{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(232,98,26,0.08);
+  border:1px solid rgba(232,98,26,0.15);
+  border-radius:50px;padding:5px 14px;
+  font-size:12px;font-weight:600;
+  color:var(--saffron);letter-spacing:0.5px;text-transform:uppercase;
+  margin-bottom:16px;
+}
+.section-title{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(28px,3.5vw,44px);
+  font-weight:800;color:var(--text-dark);
+  line-height:1.2;margin-bottom:16px;
+}
+.section-title span{color:var(--saffron);}
+.section-sub{
+  font-size:17px;line-height:1.7;color:var(--text-mid);
+  max-width:600px;
+}
+.section-header{margin-bottom:52px;}
+.section-header.centered{text-align:center;}
+.section-header.centered .section-sub{margin:0 auto;}
+
+/* ===== ABOUT ===== */
+.about{background:white;}
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:70px;align-items:center;
+}
+.about-visual{position:relative;}
+.about-img-wrap{
+  border-radius:28px;overflow:hidden;
+  box-shadow:var(--shadow-card);
+  aspect-ratio:1;
+}
+.about-img-wrap img{width:100%;height:100%;object-fit:cover;}
+.about-img-placeholder{
+  width:100%;height:100%;min-height:380px;
+  background:linear-gradient(135deg,var(--cream-dark),var(--cream));
+  display:flex;align-items:center;justify-content:center;
+  font-size:100px;
+}
+.about-accent{
+  position:absolute;bottom:-24px;right:-24px;
+  width:140px;height:140px;
+  background:linear-gradient(135deg,var(--saffron),var(--gold));
+  border-radius:24px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  color:white;text-align:center;
+  box-shadow:0 8px 32px rgba(232,98,26,0.35);
+}
+.about-accent strong{font-family:'Playfair Display',serif;font-size:36px;font-weight:900;}
+.about-accent small{font-size:12px;opacity:0.9;font-weight:500;}
+.about-features{
+  display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;
+}
+.about-feat{
+  display:flex;align-items:center;gap:10px;
+  background:var(--cream);
+  border-radius:12px;padding:12px 14px;
+  font-size:14px;font-weight:500;color:var(--text-mid);
+}
+.about-feat .feat-icon{font-size:20px;}
+/* ===== CARRIER SERVICE ===== */
+.carrier{
+  background:linear-gradient(160deg,var(--cream) 0%,var(--cream-dark) 100%);
+}
+.carrier-layout{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;}
+.meal-card{
+  background:white;border-radius:var(--radius);
+  padding:28px;
+  box-shadow:var(--shadow-card);
+  border:1px solid rgba(232,98,26,0.08);
+}
+.meal-title{
+  font-family:'Playfair Display',serif;font-size:20px;font-weight:700;
+  color:var(--text-dark);margin-bottom:20px;
+  display:flex;align-items:center;gap:8px;
+}
+.meal-items{display:flex;flex-direction:column;gap:10px;}
+.meal-item{
+  display:flex;align-items:center;gap:12px;
+  padding:10px 14px;
+  background:var(--cream);border-radius:10px;
+  font-size:14px;font-weight:500;color:var(--text-mid);
+}
+.meal-item .mi-icon{font-size:22px;}
+.weekly-grid{
+  display:grid;grid-template-columns:repeat(7,1fr);gap:8px;
+  margin-top:24px;
+}
+.day-card{
+  background:white;border-radius:12px;padding:12px 8px;text-align:center;
+  box-shadow:0 2px 8px rgba(0,0,0,0.06);
+  border:2px solid transparent;
+  transition:all 0.2s;cursor:default;
+}
+.day-card:hover{border-color:var(--saffron);transform:translateY(-3px);}
+.day-card .dc-day{font-size:11px;font-weight:600;color:var(--saffron);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.5px;}
+.day-card .dc-icon{font-size:24px;margin-bottom:6px;}
+.day-card .dc-name{font-size:11px;font-weight:500;color:var(--text-mid);line-height:1.3;}
+
+/* ===== MEAL PLANS ===== */
+.plans{background:white;}
+.plans-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+}
+.plan-card{
+  background:var(--cream);border-radius:var(--radius);
+  padding:30px 24px;
+  border:2px solid transparent;
+  transition:all 0.3s;
+  position:relative;overflow:hidden;
+}
+.plan-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,var(--saffron),var(--gold));
+}
+.plan-card:hover{
+  border-color:var(--saffron);
+  box-shadow:var(--shadow-warm);
+  transform:translateY(-4px);
+}
+.plan-card.featured{
+  background:linear-gradient(160deg,var(--saffron) 0%,var(--saffron-dark) 100%);
+  color:white;
+}
+.plan-card.featured::before{background:rgba(255,255,255,0.3);}
+.plan-icon{font-size:36px;margin-bottom:16px;}
+.plan-name{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;margin-bottom:10px;}
+.plan-card.featured .plan-name{color:white;}
+.plan-desc{font-size:14px;line-height:1.6;color:var(--text-mid);margin-bottom:18px;}
+.plan-card.featured .plan-desc{color:rgba(255,255,255,0.85);}
+.plan-features{list-style:none;display:flex;flex-direction:column;gap:8px;}
+.plan-features li{
+  display:flex;align-items:center;gap:8px;
+  font-size:13px;color:var(--text-mid);
+}
+.plan-card.featured .plan-features li{color:rgba(255,255,255,0.9);}
+.plan-features li::before{content:'✓';color:var(--green);font-weight:700;font-size:14px;}
+.plan-card.featured .plan-features li::before{color:var(--gold-light);}
+
+/* ===== CATERING ===== */
+.catering{
+  background:linear-gradient(160deg,#1A0F00 0%,#2D1A08 50%,#1A0F00 100%);
+  color:white;position:relative;overflow:hidden;
+}
+.catering::before{
+  content:'';position:absolute;inset:0;
+  background-image:radial-gradient(circle,rgba(232,98,26,0.05) 1px,transparent 1px);
+  background-size:40px 40px;
+}
+.catering .section-title{color:white;}
+.catering .section-sub{color:rgba(255,255,255,0.7);}
+.catering-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:20px;
+}
+.cat-card{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(232,98,26,0.2);
+  border-radius:var(--radius);padding:28px 20px;
+  text-align:center;
+  transition:all 0.3s;
+  backdrop-filter:blur(8px);
+}
+.cat-card:hover{
+  background:rgba(232,98,26,0.15);
+  border-color:var(--saffron);
+  transform:translateY(-4px);
+}
+.cat-icon{font-size:40px;margin-bottom:14px;display:block;}
+.cat-name{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:white;margin-bottom:8px;}
+.cat-desc{font-size:13px;color:rgba(255,255,255,0.6);line-height:1.5;}
+
+/* ===== MENU ===== */
+.menu-section{background:var(--cream);}
+.menu-tabs{
+  display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px;
+}
+.menu-tab{
+  padding:9px 20px;border-radius:50px;
+  border:2px solid rgba(232,98,26,0.2);
+  background:white;color:var(--text-mid);
+  font-size:14px;font-weight:500;cursor:pointer;
+  transition:all 0.2s;
+}
+.menu-tab.active,.menu-tab:hover{
+  background:var(--saffron);color:white;border-color:var(--saffron);
+}
+.menu-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;
+}
+.menu-item{
+  background:white;border-radius:14px;
+  padding:20px 16px;text-align:center;
+  box-shadow:0 2px 12px rgba(0,0,0,0.06);
+  border:1px solid rgba(232,98,26,0.06);
+  transition:all 0.2s;
+}
+.menu-item:hover{
+  box-shadow:var(--shadow-card);transform:translateY(-3px);
+  border-color:rgba(232,98,26,0.2);
+}
+.mi-emoji{font-size:32px;margin-bottom:10px;display:block;}
+.mi-name{font-size:14px;font-weight:600;color:var(--text-dark);}
+.mi-tag{
+  display:inline-block;margin-top:6px;
+  padding:2px 10px;border-radius:50px;
+  font-size:11px;font-weight:500;
+  background:rgba(45,106,53,0.1);color:var(--green);
+}
+.menu-panel{display:none;}
+.menu-panel.active{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;}
+
+/* ===== WHY CHOOSE US ===== */
+.why{background:white;}
+.why-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:24px;
+}
+.why-card{
+  background:var(--cream);border-radius:var(--radius);
+  padding:28px 24px;
+  transition:all 0.3s;
+  border:2px solid transparent;
+}
+.why-card:hover{
+  border-color:var(--saffron);
+  box-shadow:var(--shadow-warm);
+  background:white;
+  transform:translateY(-4px);
+}
+.why-icon{
+  font-size:36px;margin-bottom:14px;display:block;
+  filter:drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+}
+.why-name{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--text-dark);margin-bottom:8px;}
+.why-desc{font-size:13px;line-height:1.6;color:var(--text-light);}
+
+/* ===== TESTIMONIALS ===== */
+.testimonials{
+  background:linear-gradient(160deg,var(--cream-dark) 0%,var(--cream) 100%);
+}
+.testimonials-track{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+}
+.testi-card{
+  background:white;border-radius:var(--radius);
+  padding:32px 28px;
+  box-shadow:var(--shadow-card);
+  position:relative;
+}
+.testi-card::before{
+  content:'"';
+  position:absolute;top:16px;right:24px;
+  font-family:'Playfair Display',serif;
+  font-size:80px;color:rgba(232,98,26,0.08);
+  line-height:1;
+}
+.testi-stars{color:var(--gold);font-size:16px;margin-bottom:12px;letter-spacing:2px;}
+.testi-text{font-size:15px;line-height:1.7;color:var(--text-mid);margin-bottom:20px;font-style:italic;}
+.testi-author{
+  display:flex;align-items:center;gap:12px;
+  border-top:1px solid var(--cream-dark);padding-top:16px;
+}
+.testi-avatar{
+  width:44px;height:44px;border-radius:50%;
+  background:linear-gradient(135deg,var(--saffron),var(--gold));
+  display:flex;align-items:center;justify-content:center;
+  font-size:18px;color:white;font-weight:700;
+  font-family:'Playfair Display',serif;
+}
+.testi-name{font-weight:600;font-size:14px;color:var(--text-dark);}
+.testi-role{font-size:12px;color:var(--text-light);}
+
+/* ===== FAQ ===== */
+.faq{background:white;}
+.faq-list{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:12px;}
+.faq-item{
+  background:var(--cream);border-radius:var(--radius-sm);
+  overflow:hidden;border:1px solid rgba(232,98,26,0.1);
+}
+.faq-q{
+  padding:18px 24px;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;
+  font-size:15px;font-weight:600;color:var(--text-dark);
+  user-select:none;transition:background 0.2s;
+}
+.faq-q:hover{background:rgba(232,98,26,0.04);}
+.faq-arrow{
+  font-size:18px;color:var(--saffron);transition:transform 0.3s;flex-shrink:0;
+}
+.faq-item.open .faq-arrow{transform:rotate(180deg);}
+.faq-a{
+  padding:0 24px;max-height:0;overflow:hidden;transition:all 0.3s;
+  font-size:14px;line-height:1.7;color:var(--text-mid);
+}
+.faq-item.open .faq-a{padding:0 24px 18px;max-height:200px;}
+
+/* ===== CONTACT/FORMS ===== */
+.contact{
+  background:linear-gradient(160deg,var(--cream-dark) 0%,var(--cream) 100%);
+}
+.contact-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:50px;
+}
+.contact-info{display:flex;flex-direction:column;gap:20px;}
+.contact-item{
+  display:flex;align-items:flex-start;gap:14px;
+  background:white;border-radius:14px;padding:20px;
+  box-shadow:0 2px 12px rgba(0,0,0,0.05);
+}
+.ci-icon{
+  width:44px;height:44px;border-radius:12px;
+  background:linear-gradient(135deg,var(--saffron),var(--gold));
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;flex-shrink:0;
+}
+.ci-text{display:flex;flex-direction:column;}
+.ci-label{font-size:12px;font-weight:600;color:var(--text-light);text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px;}
+.ci-val{font-size:15px;font-weight:600;color:var(--text-dark);}
+.ci-val a{color:var(--saffron);text-decoration:none;}
+.ci-val a:hover{text-decoration:underline;}
+
+.contact-form{
+  background:white;border-radius:var(--radius);padding:36px;
+  box-shadow:var(--shadow-card);
+}
+.form-title{
+  font-family:'Playfair Display',serif;font-size:22px;font-weight:700;
+  color:var(--text-dark);margin-bottom:24px;
+}
+.form-row{display:flex;gap:16px;}
+.form-group{flex:1;display:flex;flex-direction:column;gap:6px;margin-bottom:16px;}
+.form-group label{font-size:13px;font-weight:600;color:var(--text-mid);}
+.form-group input,.form-group select,.form-group textarea{
+  padding:12px 16px;border-radius:10px;
+  border:1.5px solid rgba(232,98,26,0.15);
+  background:var(--cream);
+  font-family:'DM Sans',sans-serif;
+  font-size:14px;color:var(--text-dark);
+  transition:border-color 0.2s;outline:none;
+}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{
+  border-color:var(--saffron);background:white;
+}
+.form-group textarea{resize:vertical;min-height:90px;}
+.form-submit{
+  width:100%;padding:14px;
+  background:linear-gradient(135deg,var(--saffron),var(--saffron-dark));
+  color:white;border:none;border-radius:50px;
+  font-family:'DM Sans',sans-serif;
+  font-size:15px;font-weight:600;cursor:pointer;
+  box-shadow:0 6px 20px rgba(232,98,26,0.3);
+  transition:all 0.25s;
+}
+.form-submit:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(232,98,26,0.4);}
+.form-success{
+  display:none;text-align:center;padding:24px;
+  background:rgba(45,106,53,0.08);border-radius:12px;
+  color:var(--green);font-weight:600;
+}
+/* ===== SERVICE AREAS ===== */
+.areas{background:white;}
+.areas-list{
+  display:flex;flex-wrap:wrap;gap:10px;
+}
+.area-tag{
+  padding:8px 16px;
+  background:var(--cream);
+  border:1px solid rgba(232,98,26,0.15);
+  border-radius:50px;
+  font-size:13px;font-weight:500;color:var(--text-mid);
+  transition:all 0.2s;
+}
+.area-tag:hover{background:var(--saffron);color:white;border-color:var(--saffron);}
+
+/* ===== FINAL CTA ===== */
+.final-cta{
+  background:linear-gradient(135deg,var(--saffron) 0%,var(--saffron-dark) 40%,#8B2500 100%);
+  color:white;text-align:center;padding:100px 5%;
+  position:relative;overflow:hidden;
+}
+.final-cta::before{
+  content:'';position:absolute;inset:0;
+  background-image:radial-gradient(circle,rgba(255,255,255,0.05) 1px,transparent 1px);
+  background-size:30px 30px;
+}
+.final-cta .section-title{color:white;}
+.final-cta .section-sub{color:rgba(255,255,255,0.85);margin:0 auto 40px;}
+.cta-btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;}
+.btn-white{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:14px 28px;
+  background:white;
+  color:var(--saffron-dark);border-radius:50px;
+  text-decoration:none;font-size:15px;font-weight:700;
+  box-shadow:0 6px 20px rgba(0,0,0,0.15);
+  transition:all 0.25s;
+}
+.btn-white:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(0,0,0,0.2);}
+.btn-outline-white{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:14px 28px;
+  background:transparent;
+  border:2px solid rgba(255,255,255,0.6);
+  color:white;border-radius:50px;
+  text-decoration:none;font-size:15px;font-weight:600;
+  transition:all 0.25s;
+}
+.btn-outline-white:hover{background:rgba(255,255,255,0.15);border-color:white;}
+
+/* ===== FOOTER ===== */
+footer{
+  background:var(--text-dark);color:rgba(255,255,255,0.8);
+  padding:60px 5% 30px;
+}
+.footer-grid{
+  max-width:1200px;margin:0 auto;
+  display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:48px;
+  padding-bottom:40px;
+  border-bottom:1px solid rgba(255,255,255,0.1);
+}
+.footer-brand{}
+.footer-logo{
+  font-family:'Playfair Display',serif;
+  font-size:20px;font-weight:700;color:white;
+  margin-bottom:12px;
+}
+.footer-logo span{color:var(--saffron);}
+.footer-tagline{font-size:14px;line-height:1.6;color:rgba(255,255,255,0.5);margin-bottom:20px;}
+.footer-social{display:flex;gap:10px;}
+.social-btn{
+  width:36px;height:36px;border-radius:10px;
+  background:rgba(255,255,255,0.08);
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;text-decoration:none;
+  transition:background 0.2s;
+}
+.social-btn:hover{background:var(--saffron);}
+.footer-col-title{
+  font-size:14px;font-weight:700;color:white;
+  margin-bottom:20px;text-transform:uppercase;letter-spacing:0.5px;
+}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.footer-links a{
+  text-decoration:none;color:rgba(255,255,255,0.5);
+  font-size:14px;transition:color 0.2s;
+}
+.footer-links a:hover{color:var(--saffron);}
+.footer-contact-list{display:flex;flex-direction:column;gap:12px;}
+.footer-contact-item{
+  display:flex;align-items:flex-start;gap:10px;
+  font-size:13px;color:rgba(255,255,255,0.5);line-height:1.5;
+}
+.footer-contact-item .fci-icon{font-size:16px;margin-top:1px;flex-shrink:0;}
+.footer-bottom{
+  max-width:1200px;margin:28px auto 0;
+  display:flex;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;gap:12px;
+}
+.footer-copy{font-size:13px;color:rgba(255,255,255,0.35);}
+.footer-copy span{color:var(--saffron);}
+.footer-veg{
+  display:flex;align-items:center;gap:6px;
+  font-size:13px;color:rgba(255,255,255,0.4);
+}
+.veg-symbol{
+  width:18px;height:18px;border:2px solid var(--green-light);
+  border-radius:3px;display:flex;align-items:center;justify-content:center;
+}
+.veg-dot{
+  width:8px;height:8px;border-radius:50%;
+  background:var(--green-light);
+}
+
+/* ===== STICKY ELEMENTS ===== */
+.whatsapp-float{
+  position:fixed;bottom:80px;right:20px;z-index:900;
+  width:56px;height:56px;border-radius:50%;
+  background:linear-gradient(135deg,#25D366,#1DA851);
+  display:flex;align-items:center;justify-content:center;
+  font-size:26px;
+  box-shadow:0 6px 24px rgba(37,211,102,0.4);
+  text-decoration:none;
+  animation:pulse 2s ease-in-out infinite;
+  transition:transform 0.2s;
+}
+.whatsapp-float:hover{transform:scale(1.1);animation:none;}
+
+.mobile-sticky{
+  display:none;
+  position:fixed;bottom:0;left:0;right:0;z-index:900;
+  background:white;
+  padding:10px 16px;
+  box-shadow:0 -4px 20px rgba(0,0,0,0.12);
+  gap:10px;
+}
+.mobile-sticky a{
+  flex:1;display:flex;align-items:center;justify-content:center;gap:6px;
+  padding:12px;border-radius:12px;
+  text-decoration:none;font-size:13px;font-weight:600;
+}
+.msc-call{background:var(--saffron);color:white;}
+.msc-wa{background:#25D366;color:white;}
+.msc-order{background:var(--green);color:white;}
+
+/* ===== DIVIDER ===== */
+.wave-divider{
+  width:100%;overflow:hidden;line-height:0;
+}
+.wave-divider svg{display:block;width:100%;}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeInUp{
+  from{opacity:0;transform:translateY(30px);}
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes fadeInRight{
+  from{opacity:0;transform:translateX(40px);}
+  to{opacity:1;transform:translateX(0);}
+}
+@keyframes floatCard{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-8px);}
+}
+@keyframes pulse{
+  0%,100%{box-shadow:0 6px 24px rgba(37,211,102,0.4);}
+  50%{box-shadow:0 6px 32px rgba(37,211,102,0.6),0 0 0 10px rgba(37,211,102,0.08);}
+}
+
+.reveal{
+  opacity:0;transform:translateY(24px);
+  transition:opacity 0.65s ease,transform 0.65s ease;
+}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+/* ===== MAP ===== */
+.map-section{background:var(--cream);}
+.map-container{
+  border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-card);
+  height:360px;
+}
+.map-container iframe{width:100%;height:100%;border:none;}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){
+  .hero-container{grid-template-columns:1fr;gap:40px;}
+  .hero-visual{order:-1;max-width:480px;margin:0 auto;}
+  .hero-img-frame{aspect-ratio:16/9;}
+  .hero-float-card.card1{bottom:-16px;left:0;}
+  .hero-float-card.card2{top:16px;right:0;}
+  .about-grid{grid-template-columns:1fr;}
+  .carrier-layout{grid-template-columns:1fr;}
+  .plans-grid{grid-template-columns:1fr 1fr;}
+  .catering-grid{grid-template-columns:repeat(2,1fr);}
+  .testimonials-track{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .contact-grid{grid-template-columns:1fr;}
+}
+
+@media(max-width:768px){
+  .nav-links,.nav-cta{display:none;}
+  .hamburger{display:flex;}
+  section{padding:70px 4%;}
+  .plans-grid{grid-template-columns:1fr;}
+  .catering-grid{grid-template-columns:repeat(2,1fr);}
+  .testimonials-track{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .mobile-sticky{display:flex;}
+  .whatsapp-float{bottom:84px;}
+  .form-row{flex-direction:column;}
+  .weekly-grid{grid-template-columns:repeat(4,1fr);}
+}
+
+@media(max-width:480px){
+  .hero-btns{flex-direction:column;}
+  .hero-btns a,.hero-btns button{width:100%;justify-content:center;}
+  .catering-grid{grid-template-columns:1fr 1fr;}
+  .weekly-grid{grid-template-columns:repeat(4,1fr);}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo">
+    <div class="nav-logo-icon">🍱</div>
+    <div class="nav-logo-text">
+      <span class="nav-logo-main">Venkata Sai Ambica</span>
+      <span class="nav-logo-sub">Pure Veg Caterers • Hyderabad</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#carrier">Carrier Service</a></li>
+    <li><a href="#catering">Catering</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-cta">
+    <a href="tel:9247160026" class="btn-call-nav">📞 Call Now</a>
+  </div>
+  <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#carrier" onclick="closeMenu()">🍱 Carrier Service</a>
+  <a href="#catering" onclick="closeMenu()">🎉 Catering</a>
+  <a href="#menu" onclick="closeMenu()">🍽️ Menu</a>
+  <a href="#testimonials" onclick="closeMenu()">⭐ Reviews</a>
+  <a href="#contact" onclick="closeMenu()">📞 Contact</a>
+  <div class="mobile-cta-row">
+    <a href="tel:9247160026" class="btn-primary" style="flex:1;justify-content:center;">📞 Call</a>
+    <a href="https://wa.me/919247160026" target="_blank" class="btn-whatsapp" style="flex:1;justify-content:center;">💬 WhatsApp</a>
+  </div>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-container">
+    <div class="hero-content">
+      <div class="hero-badge">🌿 100% Pure Vegetarian &nbsp;•&nbsp; Hyderabad's Trusted Choice</div>
+      <h1 class="hero-title">
+        Fresh Homely
+        <span>Pure Veg Meals</span>
+        Delivered To Your <em>Doorstep</em>
+      </h1>
+      <p class="hero-sub">
+        Serving Hyderabad for <strong>15+ years</strong> with healthy homemade meals, reliable daily carrier service and premium catering for every occasion.
+      </p>
+      <div class="hero-trust">
+        <div class="trust-pill"><span class="star">⭐</span> 10,000+ Happy Customers</div>
+        <div class="trust-pill"><span class="star">⭐</span> 100+ Daily Carriers</div>
+        <div class="trust-pill"><span class="star">⭐</span> 15+ Years Experience</div>
+        <div class="trust-pill"><span class="star">⭐</span> 500+ Catering Events</div>
+      </div>
+      <div class="hero-btns">
+        <a href="tel:9247160026" class="btn-primary">📞 Call Now</a>
+        <a href="https://wa.me/919247160026" target="_blank" class="btn-whatsapp">💬 WhatsApp Us</a>
+        <a href="#carrier" class="btn-outline">🍱 Start Carrier Service</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-frame">
+        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&q=80" 
+             alt="Fresh South Indian Vegetarian Meals"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+        <div class="hero-img-placeholder" style="display:none;">
+          <div class="big-icon">🍛</div>
+          <p>Fresh South Indian Thali</p>
+          <small>Homemade with Love</small>
+        </div>
+      </div>
+      <div class="hero-float-card card1">
+        <span class="hfc-icon">🚚</span>
+        <div class="hfc-text">
+          <div class="hfc-num">Daily Fresh</div>
+          <div class="hfc-label">Delivered on time, every day</div>
+        </div>
+      </div>
+      <div class="hero-float-card card2">
+        <span class="hfc-icon">🌿</span>
+        <div class="hfc-text">
+          <div class="hfc-num">100% Pure Veg</div>
+          <div class="hfc-label">No compromise on quality</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CARRIER SERVICE ===== -->
+<section class="carrier reveal" id="carrier">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">🍱 Daily Carrier</div>
+      <h2 class="section-title">Daily Fresh Meals <span>Delivered</span></h2>
+      <p class="section-sub">Enjoy freshly prepared vegetarian meals delivered directly to your home, hostel, office or workplace — every single day.</p>
+    </div>
+    <div class="carrier-layout">
+      <div>
+        <div class="meal-card">
+          <div class="meal-title">🍽️ What's In Your Daily Meal?</div>
+          <div class="meal-items">
+            <div class="meal-item"><span class="mi-icon">🍚</span> Steamed Rice — Fresh, soft & fluffy</div>
+            <div class="meal-item"><span class="mi-icon">🥘</span> Curry — Freshly cooked vegetable curry</div>
+            <div class="meal-item"><span class="mi-icon">🥣</span> Sambar — Traditional homemade sambar</div>
+            <div class="meal-item"><span class="mi-icon">🥛</span> Fresh Curd — Probiotic & cooling</div>
+            <div class="meal-item"><span class="mi-icon">🍮</span> Sweet — Homemade dessert every day</div>
+            <div class="meal-item"><span class="mi-icon">⭐</span> Special Item Of The Day</div>
+          </div>
+        </div>
+        <div style="margin-top:24px;text-align:center;">
+          <a href="#contact" class="btn-primary">🍱 Start My Carrier Service</a>
+        </div>
+      </div>
+      <div>
+        <div class="meal-card">
+          <div class="meal-title">📅 Weekly Special Menu</div>
+          <div class="weekly-grid">
+            <div class="day-card"><div class="dc-day">Mon</div><div class="dc-icon">🍋</div><div class="dc-name">Pulihora</div></div>
+            <div class="day-card"><div class="dc-day">Tue</div><div class="dc-icon">🌶️</div><div class="dc-name">Mirchi Bajji</div></div>
+            <div class="day-card"><div class="dc-day">Wed</div><div class="dc-icon">🟡</div><div class="dc-name">Pakoda</div></div>
+            <div class="day-card"><div class="dc-day">Thu</div><div class="dc-icon">🥔</div><div class="dc-name">Veg Cutlet</div></div>
+            <div class="day-card"><div class="dc-day">Fri</div><div class="dc-icon">🫘</div><div class="dc-name">Punugulu</div></div>
+            <div class="day-card"><div class="dc-day">Sat</div><div class="dc-icon">🟠</div><div class="dc-name">Masala Vada</div></div>
+            <div class="day-card" style="grid-column:span 1;"><div class="dc-day">Sun</div><div class="dc-icon">🥦</div><div class="dc-name">Veg Bonda</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MEAL PLANS ===== -->
+<section class="plans reveal" id="plans">
+  <div class="section-inner">
+    <div class="section-header centered">
+      <div class="section-tag">🎛️ Customize</div>
+      <h2 class="section-title">Meals <span>Customized</span> For Your Needs</h2>
+      <p class="section-sub">We understand everyone has different tastes and requirements. Choose a plan that works for you.</p>
+    </div>
+    <div class="plans-grid">
+      <div class="plan-card">
+        <div class="plan-icon">🏠</div>
+        <div class="plan-name">Home Meal Plan</div>
+        <div class="plan-desc">Perfect for families and individuals who want home-cooked food without the effort.</div>
+        <ul class="plan-features">
+          <li>Customizable rice quantity</li>
+          <li>Less spice option available</li>
+          <li>Extra curd on request</li>
+          <li>Senior-citizen friendly meals</li>
+          <li>Monthly subscription plans</li>
+        </ul>
+      </div>
+      <div class="plan-card featured">
+        <div class="plan-icon">🏢</div>
+        <div class="plan-name">Office/Corporate Plan</div>
+        <div class="plan-desc">Bulk meal delivery for teams, offices and corporate groups — reliable, on time, every day.</div>
+        <ul class="plan-features">
+          <li>Bulk orders for entire office</li>
+          <li>Flexible pick-up or delivery</li>
+          <li>Corporate invoice provided</li>
+          <li>Dedicated account manager</li>
+          <li>Special monthly pricing</li>
+        </ul>
+      </div>
+      <div class="plan-card">
+        <div class="plan-icon">🎓</div>
+        <div class="plan-name">Student / Hostel Plan</div>
+        <div class="plan-desc">Affordable, nutritious homely food for students living away from home across Hyderabad.</div>
+        <ul class="plan-features">
+          <li>Budget-friendly pricing</li>
+          <li>Breakfast + lunch combos</li>
+          <li>Weekly menu variety</li>
+          <li>Hygienic & safe food</li>
+          <li>Flexible subscription</li>
+        </ul>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <a href="https://wa.me/919247160026?text=Hi, I want to customize my meal plan" target="_blank" class="btn-primary">💬 Discuss Custom Plan on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CATERING ===== -->
+<section class="catering reveal" id="catering">
+  <div class="section-inner" style="position:relative;z-index:2;">
+    <div class="section-header centered">
+      <div class="section-tag" style="background:rgba(232,98,26,0.2);border-color:rgba(232,98,26,0.3);color:#F5832E;">🎉 Catering Services</div>
+      <h2 class="section-title">Making Every Celebration <span style="color:var(--gold-light);">Memorable</span></h2>
+      <p class="section-sub" style="margin:0 auto;">From intimate family functions to grand weddings — we bring authentic homemade vegetarian flavours to every occasion.</p>
+    </div>
+    <div class="catering-grid">
+      <div class="cat-card"><span class="cat-icon">💍</span><div class="cat-name">Weddings</div><div class="cat-desc">Grand wedding feasts with traditional flavours for all your guests</div></div>
+      <div class="cat-card"><span class="cat-icon">💒</span><div class="cat-name">Engagements</div><div class="cat-desc">Make your engagement celebration delicious and unforgettable</div></div>
+      <div class="cat-card"><span class="cat-icon">🎂</span><div class="cat-name">Birthday Parties</div><div class="cat-desc">Special birthday spreads loved by kids and adults alike</div></div>
+      <div class="cat-card"><span class="cat-icon">🏠</span><div class="cat-name">Housewarming</div><div class="cat-desc">Bless your new home with warm, homely vegetarian food</div></div>
+      <div class="cat-card"><span class="cat-icon">🏢</span><div class="cat-name">Corporate Events</div><div class="cat-desc">Professional catering for office events, seminars and gatherings</div></div>
+      <div class="cat-card"><span class="cat-icon">🙏</span><div class="cat-name">Religious Functions</div><div class="cat-desc">Pure satvik vegetarian meals for all religious occasions</div></div>
+      <div class="cat-card"><span class="cat-icon">🎊</span><div class="cat-name">Festival Celebrations</div><div class="cat-desc">Celebrate every festival with traditional South Indian delicacies</div></div>
+      <div class="cat-card"><span class="cat-icon">👨‍👩‍👧‍👦</span><div class="cat-name">Family Functions</div><div class="cat-desc">Family gatherings made special with homemade recipes and care</div></div>
+    </div>
+    <div style="text-align:center;margin-top:48px;">
+      <a href="#contact" class="btn-white" style="display:inline-flex;align-items:center;gap:8px;padding:16px 36px;font-size:16px;">🎉 Request Catering Quote</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section class="menu-section reveal" id="menu">
+  <div class="section-inner">
+    <div class="section-header centered">
+      <div class="section-tag">🍽️ Our Menu</div>
+      <h2 class="section-title">A Feast of <span>Authentic Flavours</span></h2>
+      <p class="section-sub">Explore our extensive pure vegetarian menu crafted with traditional South Indian recipes.</p>
+    </div>
+    <div class="menu-tabs" id="menuTabs">
+      <button class="menu-tab active" onclick="showMenu('rice')">🍚 Rice Varieties</button>
+      <button class="menu-tab" onclick="showMenu('curry')">🥘 Curries</button>
+      <button class="menu-tab" onclick="showMenu('dal')">🫘 Dal</button>
+      <button class="menu-tab" onclick="showMenu('breakfast')">🌅 Breakfast</button>
+      <button class="menu-tab" onclick="showMenu('snacks')">🟡 Snacks</button>
+      <button class="menu-tab" onclick="showMenu('sweets')">🍮 Sweets</button>
+    </div>
+    <div id="menu-rice" class="menu-panel active">
+      <div class="menu-item"><span class="mi-emoji">🍋</span><div class="mi-name">Pulihora</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🍋</span><div class="mi-name">Lemon Rice</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🍅</span><div class="mi-name">Tomato Rice</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🥥</span><div class="mi-name">Coconut Rice</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🥛</span><div class="mi-name">Curd Rice</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🍛</span><div class="mi-name">Veg Biryani</div><span class="mi-tag">Veg</span></div>
+    </div>
+    <div id="menu-curry" class="menu-panel">
+      <div class="menu-item"><span class="mi-emoji">🍆</span><div class="mi-name">Gutti Vankaya</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🥔</span><div class="mi-name">Aloo Kurma</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🫘</span><div class="mi-name">Chana Masala</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🥦</span><div class="mi-name">Mixed Veg Curry</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🧀</span><div class="mi-name">Paneer Butter Masala</div><span class="mi-tag">Veg</span></div>
+    </div>
+    <div id="menu-dal" class="menu-panel">
+      <div class="menu-item"><span class="mi-emoji">🍅</span><div class="mi-name">Tomato Pappu</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🥬</span><div class="mi-name">Palakura Pappu</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🥭</span><div class="mi-name">Mango Dal</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🫘</span><div class="mi-name">Plain Dal</div><span class="mi-tag">Veg</span></div>
+    </div>
+    <div id="menu-breakfast" class="menu-panel">
+      <div class="menu-item"><span class="mi-emoji">🫓</span><div class="mi-name">Idli</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🥞</span><div class="mi-name">Dosa</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🟢</span><div class="mi-name">Pesarattu</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🍚</span><div class="mi-name">Pongal</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🌾</span><div class="mi-name">Upma</div><span class="mi-tag">Veg</span></div>
+    </div>
+    <div id="menu-snacks" class="menu-panel">
+      <div class="menu-item"><span class="mi-emoji">🌶️</span><div class="mi-name">Mirchi Bajji</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🟡</span><div class="mi-name">Pakoda</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🔵</span><div class="mi-name">Punugulu</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🟠</span><div class="mi-name">Masala Vada</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🥦</span><div class="mi-name">Vegetable Cutlet</div><span class="mi-tag">Veg</span></div>
+    </div>
+    <div id="menu-sweets" class="menu-panel">
+      <div class="menu-item"><span class="mi-emoji">🍡</span><div class="mi-name">Gulab Jamun</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🟨</span><div class="mi-name">Kesari</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🟠</span><div class="mi-name">Boondi Laddu</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🍮</span><div class="mi-name">Payasam</div><span class="mi-tag">Veg</span></div>
+      <div class="menu-item"><span class="mi-emoji">🍞</span><div class="mi-name">Double Ka Meetha</div><span class="mi-tag">Veg</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY CHOOSE US ===== -->
+<section class="why reveal" id="why">
+  <div class="section-inner">
+    <div class="section-header centered">
+      <div class="section-tag">✨ Why Us</div>
+      <h2 class="section-title">Why Thousands <span>Choose Us</span></h2>
+      <p class="section-sub">We're not just a food service — we're your trusted daily partner for healthy, homely nutrition.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><span class="why-icon">🏠</span><div class="why-name">Homemade Taste</div><div class="why-desc">Every dish is cooked with traditional home recipes that remind you of mother's cooking.</div></div>
+      <div class="why-card"><span class="why-icon">🌿</span><div class="why-name">Pure Vegetarian</div><div class="why-desc">100% pure vegetarian kitchen — no compromise, no cross-contamination, ever.</div></div>
+      <div class="why-card"><span class="why-icon">🧼</span><div class="why-name">Hygienic Preparation</div><div class="why-desc">Prepared in a clean, food-safe kitchen following strict hygiene standards daily.</div></div>
+      <div class="why-card"><span class="why-icon">🚚</span><div class="why-name">Reliable Delivery</div><div class="why-desc">On-time delivery every single day — because you rely on us and we never let you down.</div></div>
+      <div class="why-card"><span class="why-icon">🥗</span><div class="why-name">Fresh Ingredients</div><div class="why-desc">Fresh vegetables, quality spices and pure ingredients sourced and used daily.</div></div>
+      <div class="why-card"><span class="why-icon">👨‍🍳</span><div class="why-name">Experienced Team</div><div class="why-desc">15+ years of experience means we know exactly how to make food people love.</div></div>
+      <div class="why-card"><span class="why-icon">🎉</span><div class="why-name">Catering Expertise</div><div class="why-desc">Hundreds of successful events — from intimate gatherings to 1000+ guest weddings.</div></div>
+      <div class="why-card"><span class="why-icon">📅</span><div class="why-name">Flexible Plans</div><div class="why-desc">Daily, weekly or monthly — customized to your schedule and food preferences.</div></div>
+      <div class="why-card"><span class="why-icon">💰</span><div class="why-name">Great Value</div><div class="why-desc">Premium quality, homemade taste and reliable service — all at fair, honest pricing.</div></div>
+      <div class="why-card"><span class="why-icon">❤️</span><div class="why-name">Customer First</div><div class="why-desc">Your satisfaction is our goal. We listen, we adjust and we always serve with heart.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials reveal" id="testimonials">
+  <div class="section-inner">
+    <div class="section-header centered">
+      <div class="section-tag">❤️ Reviews</div>
+      <h2 class="section-title">Loved By Thousands <span>Across Hyderabad</span></h2>
+      <p class="section-sub">Don't just take our word for it — here's what our customers say.</p>
+    </div>
+    <div class="testimonials-track">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">The food tastes exactly like home. Perfect for daily office lunches. My team and I have been getting the carrier service for over a year now and the quality has never dropped. Highly recommended!</p>
+        <div class="testi-author">
+          <div class="testi-avatar">R</div>
+          <div><div class="testi-name">Ravi Kumar</div><div class="testi-role">IT Professional, Hitech City</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">Excellent service and consistent quality every day. As a student away from home, finding Venkata Sai Ambica was a blessing. The food is hygienic, delicious and feels just like mom's cooking.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">P</div>
+          <div><div class="testi-name">Priya Sharma</div><div class="testi-role">Student, JNTU Kukatpally</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">Our family function catering was outstanding. 200+ guests and everyone appreciated the authentic South Indian food. The team was professional, punctual and handled everything perfectly.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">S</div>
+          <div><div class="testi-name">Suresh Reddy</div><div class="testi-role">Family Function, Madhapur</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICE AREAS ===== -->
+<section class="areas reveal" id="areas">
+  <div class="section-inner">
+    <div class="section-header centered">
+      <div class="section-tag">📍 We Serve</div>
+      <h2 class="section-title">Delivering Across <span>Hyderabad</span></h2>
+      <p class="section-sub">We cover all major areas near Hitech City and Central Hyderabad for daily carrier service and catering.</p>
+    </div>
+    <div class="areas-list" style="justify-content:center;">
+      <span class="area-tag">📍 Hitech City</span>
+      <span class="area-tag">📍 Madhapur</span>
+      <span class="area-tag">📍 Kukatpally</span>
+      <span class="area-tag">📍 KPHB</span>
+      <span class="area-tag">📍 Miyapur</span>
+      <span class="area-tag">📍 JNTU</span>
+      <span class="area-tag">📍 Gachibowli</span>
+      <span class="area-tag">📍 Kondapur</span>
+      <span class="area-tag">📍 Manikonda</span>
+      <span class="area-tag">📍 Nizampet</span>
+      <span class="area-tag">📍 Bachupally</span>
+      <span class="area-tag">📍 Ameerpet</span>
+      <span class="area-tag">📍 SR Nagar</span>
+      <span class="area-tag">📍 Punjagutta</span>
+      <span class="area-tag">📍 Begumpet</span>
+      <span class="area-tag">📍 Central Hyderabad</span>
+    </div>
+    <p style="text-align:center;margin-top:24px;font-size:14px;color:var(--text-light);">Not sure if we serve your area? <a href="https://wa.me/919247160026" style="color:var(--saffron);font-weight:600;">WhatsApp us to check</a></p>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq reveal" id="faq" style="background:var(--cream);">
+  <div class="section-inner">
+    <div class="section-header centered">
+      <div class="section-tag">❓ FAQ</div>
+      <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you provide daily carrier service? <span class="faq-arrow">▼</span></div>
+        <div class="faq-a">Yes! We provide daily home and office meal delivery across Hyderabad. You can subscribe for weekly or monthly plans and get fresh meals delivered every day at your preferred time.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Can meals be customized? <span class="faq-arrow">▼</span></div>
+  
+  <!-- ===== CONTACT ===== -->
+<section class="contact reveal" id="contact">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">📞 Get In Touch</div>
+      <h2 class="section-title">Start Your Meal Journey <span>Today</span></h2>
+      <p class="section-sub">Fill in the form below or reach us directly. We respond quickly!</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="ci-icon">📞</div>
+          <div class="ci-text">
+            <span class="ci-label">Phone</span>
+            <span class="ci-val"><a href="tel:9247160026">9247160026</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">💬</div>
+          <div class="ci-text">
+            <span class="ci-label">WhatsApp</span>
+            <span class="ci-val"><a href="https://wa.me/919247160026" target="_blank">Chat on WhatsApp</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">✉️</div>
+          <div class="ci-text">
+            <span class="ci-label">Email</span>
+            <span class="ci-val"><a href="mailto:venkatasaiambicacaterers@gmail.com" style="font-size:13px;">venkatasaiambicacaterers@gmail.com</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">📍</div>
+          <div class="ci-text">
+            <span class="ci-label">Location</span>
+            <span class="ci-val">Near Hitech City, Hyderabad, Telangana</span>
+          </div>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;">
+          <a href="tel:9247160026" class="btn-primary">📞 Call Now</a>
+          <a href="https://wa.me/919247160026" target="_blank" class="btn-whatsapp">💬 WhatsApp</a>
+        </div>
+      </div>
+      <div class="contact-form">
+        <div class="form-title">Send Us a Message</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <input type="text" id="fname" placeholder="Enter your name"/>
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" id="fphone" placeholder="Your phone number"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>What Do You Need?</label>
+          <select id="ftype">
+            <option value="">Select service...</option>
+            <option>Daily Carrier Service</option>
+            <option>Monthly Meal Plan</option>
+            <option>Wedding Catering</option>
+            <option>Birthday Party Catering</option>
+            <option>Corporate Event Catering</option>
+            <option>Religious Function Catering</option>
+            <option>Other Catering</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Any Additional Details</label>
+          <textarea id="fmsg" placeholder="Tell us more about your requirement..."></textarea>
+        </div>
+        <button class="form-submit" onclick="submitForm()">🚀 Send Enquiry</button>
+        <div class="form-success" id="formSuccess">
+          ✅ Thank you! We'll call you back within a few hours. You can also WhatsApp us for a faster response.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MAP ===== -->
+<section class="map-section reveal">
+  <div class="section-inner">
+    <div class="section-header centered">
+      <div class="section-tag">🗺️ Find Us</div>
+      <h2 class="section-title">We're Near <span>Hitech City</span></h2>
+    </div>
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30452.30736258489!2d78.35660!3d17.44878!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb93dca76bc8ed%3A0x4e77a8b0b7d5b8e4!2sHitech%20City%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Venkata Sai Ambica Caterers Location - Near Hitech City Hyderabad">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="final-cta">
+  <div style="position:relative;z-index:2;">
+    <div class="section-tag" style="background:rgba(255,255,255,0.15);border-color:rgba(255,255,255,0.3);color:white;margin:0 auto 20px;display:inline-flex;">🍱 Ready To Start?</div>
+    <h2 class="section-title" style="font-size:clamp(30px,4vw,48px);margin-bottom:16px;">Ready To Enjoy Fresh Homely<br/>Food Every Day?</h2>
+    <p class="section-sub" style="margin-bottom:40px;">Join thousands of satisfied customers across Hyderabad. Start your carrier service today or book catering for your next event.</p>
+    <div class="cta-btns">
+      <a href="tel:9247160026" class="btn-white">📞 Call Now</a>
+      <a href="https://wa.me/919247160026" target="_blank" class="btn-white" style="background:#25D366;color:white;">💬 WhatsApp Now</a>
+      <a href="#contact" class="btn-outline-white">🍱 Start Carrier Service</a>
+      <a href="#contact" class="btn-outline-white">🎉 Book Catering</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">Venkata Sai <span>Ambica</span> Caterers</div>
+      <p class="footer-tagline">Homely Pure Veg Meals Delivered Fresh Every Day. Serving Hyderabad for 15+ years with love, quality and consistency.</p>
+      <div class="footer-social">
+        <a href="tel:9247160026" class="social-btn" title="Call">📞</a>
+        <a href="https://wa.me/919247160026" target="_blank" class="social-btn" title="WhatsApp">💬</a>
+        <a href="mailto:venkatasaiambicacaterers@gmail.com" class="social-btn" title="Email">✉️</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Quick Links</div>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#carrier">Carrier Service</a></li>
+        <li><a href="#catering">Catering</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Services</div>
+      <ul class="footer-links">
+        <li><a href="#carrier">Daily Carrier Service</a></li>
+        <li><a href="#plans">Monthly Meal Plans</a></li>
+        <li><a href="#catering">Wedding Catering</a></li>
+        <li><a href="#catering">Corporate Catering</a></li>
+        <li><a href="#catering">Birthday Catering</a></li>
+        <li><a href="#catering">Religious Functions</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact Us</div>
+      <div class="footer-contact-list">
+        <div class="footer-contact-item"><span class="fci-icon">📍</span><span>Near Hitech City, Hyderabad, Telangana</span></div>
+        <div class="footer-contact-item"><span class="fci-icon">📞</span><span><a href="tel:9247160026" style="color:var(--saffron);text-decoration:none;">9247160026</a></span></div>
+        <div class="footer-contact-item"><span class="fci-icon">💬</span><span><a href="https://wa.me/919247160026" target="_blank" style="color:var(--saffron);text-decoration:none;">WhatsApp: 9247160026</a></span></div>
+        <div class="footer-contact-item"><span class="fci-icon">✉️</span><span style="font-size:12px;word-break:break-all;"><a href="mailto:venkatasaiambicacaterers@gmail.com" style="color:var(--saffron);text-decoration:none;">venkatasaiambicacaterers@gmail.com</a></span></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 <span>Venkata Sai Ambica Caterers</span>. All Rights Reserved.</div>
+    <div class="footer-veg">
+      <div class="veg-symbol"><div class="veg-dot"></div></div>
+      100% Pure Vegetarian
+    </div>
+  </div>
+</footer>
+
+<!-- ===== FLOATING ELEMENTS ===== -->
+<a href="https://wa.me/919247160026" target="_blank" class="whatsapp-float" title="Chat on WhatsApp">💬</a>
+
+<div class="mobile-sticky">
+  <a href="tel:9247160026" class="msc-call">📞 Call</a>
+  <a href="https://wa.me/919247160026" target="_blank" class="msc-wa">💬 WhatsApp</a>
+  <a href="#contact" class="msc-order">🍱 Order</a>
+</div>
+
+<!-- ===== SCRIPTS ===== -->
+<script>
+// Navbar scroll
+window.addEventListener('scroll',()=>{
+  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>60);
+});
+
+// Mobile menu
+function toggleMenu(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+function closeMenu(){
+  document.getElementById('mobileMenu').classList.remove('open');
+}
+
+// FAQ toggle
+function toggleFaq(el){
+  const item=el.parentElement;
+  const wasOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!wasOpen) item.classList.add('open');
+}
+
+// Menu tabs
+function showMenu(cat){
+  document.querySelectorAll('.menu-panel').forEach(p=>{p.classList.remove('active');p.style.display='none';});
+  document.querySelectorAll('.menu-tab').forEach(t=>t.classList.remove('active'));
+  const panel=document.getElementById('menu-'+cat);
+  panel.classList.add('active');
+  panel.style.display='grid';
+  event.target.classList.add('active');
+}
+// Init menu panels
+document.querySelectorAll('.menu-panel').forEach(p=>{
+  if(!p.classList.contains('active')) p.style.display='none';
+  else p.style.display='grid';
+});
+
+// Scroll reveal
+const observer=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){e.target.classList.add('visible');}
+  });
+},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+// Form submit
+function submitForm(){
+  const name=document.getElementById('fname').value.trim();
+  const phone=document.getElementById('fphone').value.trim();
+  if(!name||!phone){alert('Please enter your name and phone number.');return;}
+  document.getElementById('formSuccess').style.display='block';
+  document.querySelector('.form-submit').style.display='none';
+  // Open WhatsApp with pre-filled message
+  const type=document.getElementById('ftype').value;
+  const msg=document.getElementById('fmsg').value;
+  const wa=`https://wa.me/919247160026?text=Hello! I'm ${name}. Phone: ${phone}. Requirement: ${type||'General Enquiry'}. ${msg?'Details: '+msg:''}`;
+  setTimeout(()=>window.open(wa,'_blank'),1200);
+}
+
+// Smooth anchor scrolling offset for sticky nav
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const target=document.querySelector(a.getAttribute('href'));
+    if(target){
+      e.preventDefault();
+      const top=target.getBoundingClientRect().top+window.scrollY-80;
+      window.scrollTo({top,behavior:'smooth'});
+    }
+  });
+});
+</script>
+</body>
+</html>
